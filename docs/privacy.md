@@ -8,7 +8,7 @@ README Pro is a set of agent instructions and reference documents. The released 
 
 ## Processing by the host
 
-The host agent, such as Codex, reads the repository material needed to perform your request and may execute commands or access links under its permissions. Repository contents, prompts, and outputs may be processed by OpenAI according to your product, account settings, and the terms and privacy information applicable to that host. README Pro does not change those settings or provide a separate data-retention guarantee. See [OpenAI's privacy policy](https://openai.com/policies/privacy-policy/) and your account's data controls.
+The host coding agent (such as Codex, Claude Code, Antigravity, or another Agent Skills host) reads the repository material needed to perform your request and may execute commands or access links under its permissions. Repository contents, prompts, and outputs may be processed by your chosen host or model provider (for example, OpenAI when using Codex) according to your product, account settings, and that provider's terms and privacy policy. README Pro does not change those settings or provide a separate data-retention guarantee. Review your host's privacy policy (such as [OpenAI's privacy policy](https://openai.com/policies/privacy-policy/) for Codex) and your account's data controls.
 
 The skill tells the agent to use sanitized configuration examples and synthetic inputs, avoid reproducing secret values, and report checks it could not perform. Review what you share with any agent and what its output would publish.
 
