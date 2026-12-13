@@ -71,7 +71,7 @@ To update an existing GitHub marketplace installation, refresh the marketplace a
 codex plugin marketplace upgrade eni-akin
 ```
 
-The explicit upgrade from 0.1.0 to 0.1.1 was verified in isolated Codex state. Download versioned ZIPs and checksums from [GitHub Releases](https://github.com/eni-akin/readme_pro/releases/latest).
+The explicit upgrade from 0.1.1 to 0.2.0 was verified in isolated Codex state. Download versioned ZIPs and checksums from [GitHub Releases](https://github.com/eni-akin/readme_pro/releases/latest).
 
 > [!NOTE]
 > Plugin packaging currently targets the GitHub-backed Codex marketplace only. Submission to the official OpenAI directory is **deferred** at the maintainer's request; README Pro is not listed or approved there, and there is no scheduled directory submission. See the [release guide](docs/releasing.md).
