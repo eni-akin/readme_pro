@@ -4,9 +4,21 @@
 
 Give the name, specific description, useful action links, and representative proof enough visual space. Keep a decorative banner proportionate to the information it contributes. Preserve established branding; a logo is optional. Use a logical heading hierarchy, compact paragraphs, and parallel capability bullets. Reserve tables for information readers compare and diagrams for relationships that prose obscures.
 
-Use the project's tone. Restraint is a default when no style is specified, not a ban on personality, centered introductions, or tasteful emoji. Choose a coherent treatment rather than mixing multiple decorative systems. Replace generic praise with observable behavior. Avoid repeated introductions, technology badge walls, visitor counters, unsolicited star requests, and exhaustive dependency lists.
+Use the project's tone. Restraint is a default when no style is specified, not a ban on personality, centered introductions, or tasteful emoji. Choose a coherent treatment rather than mixing multiple decorative systems. Replace generic praise with observable behavior. Avoid repeated introductions, 20-badge technology walls, visitor counters, unsolicited star-begging banners, and exhaustive dependency lists.
 
-For an existing product identity, consider a compact centered logo/name, short description, and action links. Keep longer explanations and instructions left aligned. A plain text-led opening suits a small tool just as well; preserve an established alignment unless a change improves the reading route. Keep the product name available as text when a logo carries it visually.
+Choose between two coherent opening shapes based on repository assets and audience:
+
+- **Centered identity hero** (suited for projects with an icon, character/mascot, logo, or product identity): arrange elements top-to-bottom inside a centered opening while keeping longer explanations and setup instructions left aligned:
+  1. **Project character, icon, or logo** centered at top (`width="72"`–`"220"` for an icon or mascot; `width="300"`–`"720"` for a wordmark or lockup). Wrap light/dark variants in `<picture><source media="(prefers-color-scheme: dark)" srcset="..."><img src="..." width="..." alt="..."></picture>`. For compact headers, an inline `64px` icon beside the title (`<h1 align="center"><img ... width="64" valign="middle" />&nbsp; Name</h1>`) is an accepted alternative.
+  2. **Project title** directly below the icon (`# Name` inside `<div align="center">`, or `<h1 align="center">Name</h1>`). Keep the product name available as text when a visual mark carries it alone, or in descriptive `alt` text.
+  3. **Tagline and concise positioning**: one scannable tagline (`<em>`, `<strong>`, or `###`) plus 1–2 specific sentences explaining what the project does.
+  4. **Compact language switcher** (only when translations exist): `<sub>` or a single line separated by `·` or `/`.
+  5. **Cohesive badge strip(s)** for stars, releases, package version, CI, runtime/platforms, license, and social links (see [Badges and trust](#badges-and-trust)).
+  6. **Inline action and navigation strip**: `[Website](...) · [Docs](...) · [Quick start](#quick-start) · [Releases](...)` separated by `&nbsp;·&nbsp;` or `|` / `｜`.
+  7. **Horizontal divider (`---`) and/or centered hero proof** (a representative screenshot, dark/light card, or demo capture).
+- **Text-led engineering hero** (suited for minimal crates, agent skills, or focused utilities without a visual identity): lead with left-aligned `# Name`, a sharp summary, an optional single compact badge strip, and the primary route or side-by-side proof immediately below.
+
+When centering in GitHub Markdown, observe GFM HTML block rules: inside `<div align="center">`, leave **blank lines** around Markdown blocks (`# Name`, `[![badge](...)](#)`, `[Link](#)`) so GitHub parses them as Markdown rather than literal text. Inside `<p align="center">` without blank lines, use explicit HTML tags (`<a>`, `<img>`, `<strong>`, `<em>`, `<sub>`, `<br>`).
 
 Give one primary task visual priority, with a small set of descriptive secondary links such as Download, Try, Quick start, or Docs when those destinations exist. Place supporting evidence near the question it answers: a workflow preview for comprehension, a qualified comparison for differentiation, or compatibility limits for suitability. Sponsor, community, and translation links should leave that route easy to find while preserving existing commitments.
 
@@ -28,9 +40,22 @@ Use descriptive link text. Link local files relative to the README and verify he
 
 ## Badges and trust
 
-Add badges only when they answer a useful question and their targets match this repository, workflow/branch, package, or license. A badge reflects its underlying source; it is not evidence of unmeasured quality. Use a compact row when appropriate, without a fixed badge quota. Omit unknown badge targets instead of filling placeholders.
+Include badges only when their targets match a verified repository remote, workflow/branch, release, manifest package, license file, or active community channel. Omit unknown badge targets instead of filling placeholders or inventing social accounts.
 
-Consider build/test status for check results, a release or package version for availability, a license for reuse terms, and documentation or community links for help. Coverage requires an actual report; runtime/platform support requires an established support policy or test evidence. Link each badge to the relevant result, release, terms, or destination. Stars, downloads, and trending rank describe attention or activity, not correctness, security, or fitness.
+Keep badge strips visually cohesive and easy to scan:
+
+- **Match style and palette per row:** pick one Shields/Badgen style (`flat`, `flat-square`, `social`, or `for-the-badge`) and a unified color palette (e.g., monochrome `color=111111` or a single project accent hex) across each strip rather than mixing mismatched styles. Separate badges with spaces or newlines so narrow viewports wrap cleanly; use `&nbsp;` between prominent CTA buttons.
+- **Tier status badges separately from large CTA buttons:**
+  - **Status, availability & terms row (`flat`, `flat-square`, or `social`):**
+    - **Stars** (`img.shields.io/github/stars/OWNER/REPO` or `?style=social`) → link to `/stargazers`
+    - **Releases** (`img.shields.io/github/v/release/OWNER/REPO` or `badgen.net/github/release/OWNER/REPO`) → link to `/releases/latest`
+    - **Package & downloads** (`npm/v`, `crates/v`, `pypi/v`, `npm/dt`, `crates/d`) → link to the registry entry
+    - **Build/test status** (`actions/workflows/<file>/badge.svg?branch=<branch>`) → link to workflow runs
+    - **Runtime/platform & coverage** (`go-mod/go-version`, `python`, `macOS | Windows | Linux`, or a real coverage report) → link to support policy or report
+    - **License** (`img.shields.io/github/license/OWNER/REPO` or `badge/License-<SPDX>-<color>`) → link to `LICENSE`
+  - **Social media & community placement:** place verified community links (Discord `img.shields.io/discord/<id>?logo=discord&logoColor=white`, X `img.shields.io/badge/X-%40handle-000000?logo=x&logoColor=white`, Matrix, Website, Docs) in one of three clean positions—inline in the hero status strip, as a second centered row of `style=for-the-badge` / custom SVG action buttons below the inline nav strip, or as a compact hero text line (`Follow [@handle](...)`) paired with a `## Community` section near the bottom.
+
+Stars, downloads, and trending badges reflect repository attention or release activity; they are not evidence of correctness, security, or fitness. Link each badge to its actual destination (`/stargazers`, `/releases/latest`, registry, workflow, `LICENSE`, or invite).
 
 ## Detail placement
 
