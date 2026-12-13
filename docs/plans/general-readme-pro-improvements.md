@@ -126,3 +126,11 @@ Checks performed for this change:
 - `git diff --check` passed.
 
 These checks establish structural/package integrity, not improved generation behavior. The existing development requirement, PyYAML, was installed in a temporary environment; no project dependency was added.
+
+## Follow-up update (December 12, 2026)
+
+On branch `readme-layout-improvements`, guidance in [SKILL.md](../../skills/readme-pro/SKILL.md), [presentation.md](../../skills/readme-pro/references/presentation.md), [project-types.md](../../skills/readme-pro/references/project-types.md), and [verification.md](../../skills/readme-pro/references/verification.md) was expanded using the [December 12 layout pattern notes](../research/2026-12-12-reference-and-trending-layout-patterns.md):
+
+- Explicit centered identity hero ordering (icon/character above title, GFM `<div align="center">` blank-line rule, `<picture>` dark/light support, inline action strip) alongside text-led openings.
+- Cohesive two-tier badge and social-link placement (matching `style=`/palette per row, verified stars/release/package/CI/license targets, and social/CTA routing).
+- Media grid patterns (headerless HTML `<table>`, `<p float="middle">`, Markdown centered image tables), `---` rhythm, GitHub callouts, jump-linked `<details>` install tabs, scaled `License` presentations, optional public OSS closing blocks (`Community`, `Contributors`, `Sponsors`, `Star History`, centered mini-footer), and an `Agent skill or plugin` profile.
