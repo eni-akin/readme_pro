@@ -1,12 +1,20 @@
+<div align="center">
+
+<img src="assets/logo.svg" alt="README Pro violet document with gold sparkles" width="96" height="96" />
+
 # README Pro
 
-<img src="assets/logo.svg" alt="README Pro violet document with gold sparkles" width="80" height="80">
+**An agent skill that turns a repository into a clear, credible, and polished project README.**
 
-An agent skill that turns a repository into a clear, credible, and polished project README.
+[![GitHub stars](https://img.shields.io/github/stars/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/stargazers) [![Latest release](https://img.shields.io/github/v/release/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-6D28D9?style=flat-square)](LICENSE) [![GitHub Issues](https://img.shields.io/github/issues/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/issues)
+
+[Install](#install) &nbsp;·&nbsp; [Use it](#use-it) &nbsp;·&nbsp; [Examples](examples/before-after.md) &nbsp;·&nbsp; [Skill instructions](skills/readme-pro/SKILL.md) &nbsp;·&nbsp; [Releases](https://github.com/eni-akin/readme_pro/releases/latest)
+
+</div>
+
+---
 
 README Pro helps a coding agent inspect what the project actually does, choose a structure for its readers, show useful proof, and document a path to the first working result. It supports creating a README, improving an existing one, and reviewing one without edits.
-
-[Install](#install) · [Use it](#use-it) · [Examples](examples/before-after.md) · [Skill instructions](skills/readme-pro/SKILL.md)
 
 ## What it brings to the page
 
@@ -40,7 +48,8 @@ codex plugin marketplace upgrade eni-akin
 
 The explicit upgrade from 0.1.0 to 0.1.1 was verified in isolated Codex state. Download versioned ZIPs and checksums from [GitHub Releases](https://github.com/eni-akin/readme_pro/releases/latest).
 
-README Pro is currently distributed through the GitHub-backed Codex marketplace only. Submission to the official OpenAI directory is **deferred** at the maintainer's request; README Pro is not listed or approved there. There is no scheduled directory submission. See the [release guide](docs/releasing.md).
+> [!NOTE]
+> README Pro is currently distributed through the GitHub-backed Codex marketplace only. Submission to the official OpenAI directory is **deferred** at the maintainer's request; README Pro is not listed or approved there, and there is no scheduled directory submission. See the [release guide](docs/releasing.md).
 
 ### Manual skill installation
 
@@ -131,3 +140,13 @@ The editorial direction draws on the [README research supplied by the author](ht
 ## License
 
 [MIT](LICENSE) — copyright 2026 Eniola Akinpelumi.
+
+---
+
+<div align="center">
+
+**README Pro — grounded, clear, and deliberate project READMEs.**
+
+[Report Bug](https://github.com/eni-akin/readme_pro/issues) · [Request Feature](https://github.com/eni-akin/readme_pro/issues) · [Releases](https://github.com/eni-akin/readme_pro/releases/latest)
+
+</div>

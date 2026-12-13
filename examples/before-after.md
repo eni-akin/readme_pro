@@ -85,3 +85,60 @@ Designed for one local user. Authentication and shared boards are not implemente
 ````
 
 The revision puts the visible workflow first, links established setup details, and distinguishes current behavior from possible future work. If the image or guide did not exist, the agent would need to create justified supporting material or report the gap rather than emitting these links.
+
+## Branded open-source tool: centered hero, cohesive badges, and closing structure
+
+Before:
+
+````markdown
+# tracekit
+The best trace inspector!
+![stars](https://img.shields.io/github/stars/acme/tracekit?style=social)
+![license](https://img.shields.io/badge/license-MIT-blue?style=for-the-badge)
+
+Run `tracekit` to inspect traces.
+````
+
+After, given a fictional repository `acme/tracekit` with `assets/icon.png`, GitHub releases, an `MIT` `LICENSE`, `docs/README.md`, and a documented Discord invite:
+
+````markdown
+<div align="center">
+
+<img src="assets/icon.png" width="96" alt="TraceKit mascot icon" />
+
+# TraceKit
+
+*Inspect local HTTP and gRPC traces in one terminal view.*
+
+[![GitHub stars](https://img.shields.io/github/stars/acme/tracekit?style=flat-square&color=111111)](https://github.com/acme/tracekit/stargazers) [![Latest release](https://img.shields.io/github/v/release/acme/tracekit?style=flat-square&color=111111)](https://github.com/acme/tracekit/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE) [![Discord](https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/example)
+
+[Quick start](#quick-start) &nbsp;·&nbsp; [Docs](docs/README.md) &nbsp;·&nbsp; [Releases](https://github.com/acme/tracekit/releases/latest)
+
+</div>
+
+---
+
+## Quick start
+
+```sh
+tracekit capture --port 8080
+```
+
+## Community
+
+Join discussions and report trace parsing issues on [Discord](https://discord.gg/example) or in [GitHub Issues](https://github.com/acme/tracekit/issues).
+
+## License
+
+[MIT](LICENSE) — copyright 2026 Acme Contributors.
+
+---
+
+<div align="center">
+
+[Report Bug](https://github.com/acme/tracekit/issues) · [Request Feature](https://github.com/acme/tracekit/issues)
+
+</div>
+````
+
+The revision centers the existing icon above the title with blank lines inside `<div align="center">`, unifies badge styles and verified link targets, keeps body sections left aligned, and closes with grounded community, license, and issue links.

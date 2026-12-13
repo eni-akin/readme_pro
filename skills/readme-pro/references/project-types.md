@@ -49,3 +49,7 @@ State the concept and deliberate simplifications, provide a small example with k
 ## Multi-service system or monorepo
 
 Clarify repository scope, component responsibilities, and which path newcomers should run first. A compact architecture diagram helps when it explains actual data/request flow. Include only essential services and startup order in the root quick start; route component-specific instructions to existing package docs. Verify relative links from each document's directory.
+
+## Agent skill or plugin
+
+Consider a dual-audience flow (`For humans` and `For agents`) or compact per-harness installation tabs when one skill targets several coding agents. Lead with natural-language prompt examples, what the workflow produces, expected cost/runtime boundaries, and any network, file-access, or sandbox prerequisites. Document exact install/update/uninstall commands per supported harness (such as Claude Code, Codex, OpenCode, Gemini CLI, or Cursor) in a compact table or jump-linked `<details>` blocks, plus a concise table of available commands, tools, or sub-files.
