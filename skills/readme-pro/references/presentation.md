@@ -30,9 +30,17 @@ Reuse the repository's asset convention; if none exists, `docs/assets/` is a rea
 
 Inspect images at practical GitHub widths and against light and dark backgrounds. Prefer opaque backgrounds or existing theme variants where transparency makes content disappear. Keep animations few and focused; a static preview linking to a longer recording often reads better. A diagram must describe implemented components, not proposed architecture disguised as current behavior.
 
+Arrange multi-asset proofs cleanly so they fit standard desktop and narrow widths:
+
+- **Single hero proof:** center a representative screenshot or `<picture>` card (`width="720"`–`"960"` or `100%`) directly under the hero links or first section.
+- **Side-by-side pairs:** place two matching screenshots beside each other with `<p float="middle">` (`width="48%"`) or a two-column centered Markdown table (`| View A | View B |` / `| :---: | :---: |`) when titles belong above images.
+- **Feature + media grids without empty headers:** use a headerless HTML `<table>` with two percentage cells (`<td width="50%" valign="middle">` or `width="40%"` / `width="60%"`) for alternating feature summaries and screenshots, 2×2 demo GIF grids, or paired comparison charts. Keep cells concise so narrow viewports remain legible.
+
 ## Navigation and Markdown
 
-Use GitHub-compatible Markdown and modest supported HTML only where it improves the page. Do not depend on JavaScript, arbitrary CSS, or unsupported embeds. Name fenced-code languages; distinguish commands from their output and keep copyable commands free of shell prompt prefixes. State the working directory when it changes.
+Use GitHub-compatible Markdown and modest supported HTML only where it improves the page. Do not depend on JavaScript, arbitrary CSS, or unsupported embeds. Name fenced-code languages; distinguish commands from their output and keep copyable commands free of shell prompt prefixes. State the working directory when it changes. Use `---` horizontal rules sparingly between major sections to separate distinct reading stages.
+
+Use GitHub callout alerts (`> [!NOTE]`, `> [!IMPORTANT]`, `> [!TIP]`, `> [!WARNING]`) for high-signal prerequisites, breaking changes, or hosted-versus-local distinctions rather than burying them inside long paragraphs.
 
 Use compact task links for a few destinations, a contents list for substantial in-page navigation, or a short documentation directory with descriptions for separate guides. Mark audience changes with clear headings or routes. Repeated choice fields such as platform, architecture, and release channel suit a compact table; exploratory topics and long explanations suit lists or sections.
 
@@ -61,4 +69,21 @@ Stars, downloads, and trending badges reflect repository attention or release ac
 
 Summarize enough to help the next decision and link the rest. Common destinations are existing architecture docs, API references, benchmark reports, contribution guides, changelogs, security policies, and model/data documentation. Create supporting files only when the assignment needs them. Keep important limitations and costly prerequisites visible rather than hiding them in collapsible sections.
 
-Use labeled `<details>` blocks for optional integrations, advanced examples, or historical context when they help selective reading. Keep the recommended first-use route expanded. Retain existing translation routes compactly; offer language links only for available translations.
+Use labeled `<details>` blocks for optional integrations, advanced examples, extra screenshot galleries, or historical context when they help selective reading. For multi-harness or multi-platform installs, pair an inline jump bar (`[Tool A](#install-a) · [Tool B](#install-b)`) with anchored `<details id="install-...">` blocks while keeping the primary recommended route expanded. Retain existing translation routes compactly; offer language links only for available translations.
+
+## License and closing blocks
+
+Scale the `## License` section to the project's actual terms rather than repeating boilerplate:
+
+- **Standard permissive licenses (`MIT`, `Apache-2.0`, `BSD`):** state the license name and link `[LICENSE](LICENSE)` (plus copyright or `NOTICE` when present).
+- **Copyleft, source-available, or dual-use licenses (`AGPL-3.0`, `ELv2`, dual licenses):** add a plain-language summary of reserved rights or a compact `Use Case | Allowed?` compatibility table grounded in the actual `LICENSE` file and documented maintainer terms.
+- **Mixed-asset or third-party terms:** explicitly cite separate licenses for bundled fonts, example artwork, models, or `THIRD_PARTY.md` notices.
+
+When supported by verified repository facts and appropriate for a public open-source project (skip on small private utilities or targeted edits), organize closing sections cleanly:
+
+- **`## Community` / `## Support`:** verified Discord, X/Twitter, GitHub Discussions, issue links, or documented contact channels.
+- **`## Contributing`:** link `CONTRIBUTING.md` alongside the short local test/check commands.
+- **`## Contributors` / `## Thanks`:** link `/graphs/contributors` (or `contrib.rocks/image?repo=OWNER/REPO` for multi-contributor public repositories) and retain upstream acknowledgments or prior art.
+- **`## Sponsors`:** theme-aware `<picture>` sponsor logos or sponsor badges only when real sponsors exist.
+- **`## Star History`:** optional closing block for public GitHub repositories using a theme-aware `<picture>` (`api.star-history.com/chart?repos=OWNER/REPO&type=Date&theme=dark` with light fallback).
+- **Centered mini-footer:** finish long landing pages with `---` and a compact `<div align="center">` closing line plus verified action links such as `[Report Bug](.../issues) · [Request Feature](.../issues)` or site/docs links.
