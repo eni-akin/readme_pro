@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "readme-pro",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Create, improve, and review professional project READMEs grounded in repository evidence.",
   "author": { "name": "Eniola Akinpelumi", "url": "https://github.com/eni-akin" },
   "homepage": "https://github.com/eni-akin/readme_pro",
@@ -39,7 +39,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "Replace the original document-and-checkmark branding with the supplied Sparkle Page logo kit: a violet-and-gold README symbol and a matching violet app icon. README workflows are unchanged."
+        "release_notes": "Add centered hero layout, stars/releases/social badge, media grid, scaled license, and closing section guidance; add an Agent skill or plugin profile; and update README, metadata, privacy, and terms for cross-agent Agent Skills compatibility."
       }
     }
   }

@@ -4,7 +4,7 @@ README Pro is currently distributed through the GitHub-backed Codex marketplace 
 
 ## Build and check
 
-Use Python 3.9 or newer. From the repository root:
+Use Python 3.10 or newer. From the repository root:
 
 ```sh
 python3 -m pip install -r requirements-dev.txt

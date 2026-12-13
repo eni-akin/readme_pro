@@ -127,7 +127,7 @@ See [the evaluation guide](docs/evaluation.md) for realistic acceptance cases. I
 
 This repository contains the skill source; packaging does not itself establish that every agent or project has been tested. See [validation results](docs/validation.md) for the checks actually performed.
 
-For release development, use Python 3.9 or newer and install the development-only YAML parser:
+For release development, use Python 3.10 or newer and install the development-only YAML parser:
 
 ```sh
 python3 -m pip install -r requirements-dev.txt
