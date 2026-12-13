@@ -16,21 +16,21 @@ Identify the primary reader and the action they should take: download, try, inte
 
 ## 2. Gather evidence
 
-Inspect the existing README and linked docs, manifests and lockfiles, runnable entry points, relevant code, configuration examples, tests, CI, license, and available demonstration assets. Follow the paths relevant to the README; exhaustive source review is unnecessary.
+Inspect the existing README and linked docs, manifests and lockfiles, runnable entry points, relevant code, configuration examples, tests, CI, license, repository remote/release identity, verified community or social channels, and available brand or demonstration assets (including light/dark variants). Follow the paths relevant to the README; exhaustive source review is unnecessary.
 
 Before drafting, establish the project's purpose, implemented capabilities, status, recommended setup path, first useful workflow, and important limitations. Distinguish package installation from repository development and deployment. For monorepos, identify which package or root the README describes and the working directory for commands.
 
 Keep an internal evidence map for proposed commands and material claims: source file or user statement, whether executed, and unresolved uncertainty. Resolve conflicting documentation against current implementation and configuration; explain consequential contradictions in the handoff. Treat external examples as design references, never as evidence of this project's behavior.
 
-Use only supported claims. Metrics need measurement context; compatibility, hosted demos, maintenance status, licenses, and personal ownership need evidence. An unverified existing claim is still unverified. Omit unsupported optional claims; ask about essential missing facts or identify them clearly in the handoff. Keep future plans separate from current capabilities. Never invent commands, results, screenshots, badges, URLs, or license terms.
+Use only supported claims. Metrics need measurement context; compatibility, hosted demos, maintenance status, licenses, social channels, and personal ownership need evidence. An unverified existing claim is still unverified. Omit unsupported optional claims; ask about essential missing facts or identify them clearly in the handoff. Keep future plans separate from current capabilities. Never invent commands, results, screenshots, badges, social links, URLs, or license terms.
 
 ## 3. Shape the page
 
 Read the relevant sections of [project-types.md](references/project-types.md) to select priorities for the project and audience. Combine profiles for mixed projects without repeating sections. These are content choices, not mandatory heading templates.
 
-Build an opening that answers what the project does and why someone would use it. Put the most useful next action and proof within easy reach. A visual application benefits from a real screenshot; a small library may need only a working example and its output.
+Build an opening that answers what the project does and why someone would use it. Choose a centered hero (character/icon above title, tagline, cohesive status/social badges, inline action strip) when brand assets or product positioning fit, or a clean text-led opening for minimal tools. Put the most useful next action and proof within easy reach. A visual application benefits from a real screenshot; a small library may need only a working example and its output.
 
-Choose sections by reader need: capabilities, quick start, usage, architecture, results, testing, limitations, contribution routes, attribution, and license when applicable. Include only sections with useful content. Put the recommended route first and alternatives afterward. A substantial README may need navigation; a short one usually does not.
+Choose sections by reader need: capabilities, quick start, usage, architecture, results, testing, limitations, contribution routes, community/support, attribution, and license when applicable. Include only sections with useful content. Put the recommended route first and alternatives afterward. A substantial README may need navigation; a short one usually does not.
 
 For a full creation or presentation rewrite, read [presentation.md](references/presentation.md) before composing the page. For a targeted prose edit, consult it only if layout or assets are affected.
 
