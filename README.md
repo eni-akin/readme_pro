@@ -4,7 +4,7 @@
 
 # README Pro
 
-**An agent skill that turns a repository into a clear, credible, and polished project README.**
+**An open-standard agent skill (`SKILL.md`) that turns a repository into a clear, credible, and polished project README.**
 
 [![GitHub stars](https://img.shields.io/github/stars/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/stargazers) [![Latest release](https://img.shields.io/github/v/release/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-6D28D9?style=flat-square)](LICENSE) [![GitHub Issues](https://img.shields.io/github/issues/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/issues)
 
@@ -14,7 +14,7 @@
 
 ---
 
-README Pro helps a coding agent inspect what the project actually does, choose a structure for its readers, show useful proof, and document a path to the first working result. It supports creating a README, improving an existing one, and reviewing one without edits.
+Compatible with coding agents that support the Agent Skills format—including Codex, Claude Code, Antigravity, and OpenCode—README Pro helps an agent inspect what the project actually does, choose a structure for its readers, show useful proof, and document a path to the first working result. It supports creating a README, improving an existing one, and reviewing one without edits.
 
 ## What it brings to the page
 
@@ -29,16 +29,41 @@ The skill adapts the layout to the project and audience. It preserves useful exi
 
 ## Install
 
-### Codex
+### Portable skill installation (all Agent Skills hosts)
 
-Install the plugin from this repository's Codex marketplace:
+The core skill under `skills/readme-pro/` is plain Markdown with `name` and `description` frontmatter (`SKILL.md`) plus relative reference files. No API key, external service, or runtime package is required by the skill itself.
+
+Clone the repository and copy `skills/readme-pro/` into your agent's user or project skills directory (on macOS/Linux, `~/.agents/skills/` works as a shared user directory and `.agents/skills/` works at repository level):
+
+```sh
+git clone https://github.com/eni-akin/readme_pro.git
+mkdir -p ~/.agents/skills
+cp -R readme_pro/skills/readme-pro ~/.agents/skills/
+```
+
+Retain the bundled `references/`, `agents/`, and `LICENSE` files inside `readme-pro/`, and preserve any existing local customizations before copying. Install either via a portable copy or via the Codex plugin below—not both—to avoid duplicate skill discovery.
+
+| Host | User skills directory | Verification status |
+| --- | --- | --- |
+| **Codex** | `~/.agents/skills/` or `~/.codex/skills/` | Runtime-verified (Codex CLI 0.159.0) |
+| **Antigravity** | `~/.gemini/config/skills/` or `~/.gemini/antigravity/skills/` | Format-compatible (not separately runtime-tested here) |
+| **Claude Code** | `~/.claude/skills/` | Format-compatible (not separately runtime-tested here) |
+| **OpenCode** | `~/.config/opencode/skills/` | Format-compatible (not separately runtime-tested here) |
+
+Other Agent Skills–compatible hosts can copy `skills/readme-pro/` into their documented skills path; invocation syntax and discovery vary by host.
+
+<a id="codex"></a>
+
+### Codex plugin (verified)
+
+If you use Codex, you can install directly from this repository's Codex marketplace instead of copying manually:
 
 ```sh
 codex plugin marketplace add eni-akin/readme_pro
 codex plugin add readme-pro@eni-akin
 ```
 
-Start a new Codex chat and ask it to use README Pro. Plugin registration and installation are tested with Codex CLI 0.159.0. No publisher account, API key, or server is required by the plugin. Codex itself requires its normal account and permissions.
+Start a new Codex chat and ask it to use README Pro. Plugin registration and installation are tested with Codex CLI 0.159.0. No publisher account, API key, or server is required by the plugin; Codex itself requires its normal account and permissions.
 
 To update an existing GitHub marketplace installation, refresh the marketplace and start a new Codex chat:
 
@@ -49,48 +74,31 @@ codex plugin marketplace upgrade eni-akin
 The explicit upgrade from 0.1.0 to 0.1.1 was verified in isolated Codex state. Download versioned ZIPs and checksums from [GitHub Releases](https://github.com/eni-akin/readme_pro/releases/latest).
 
 > [!NOTE]
-> README Pro is currently distributed through the GitHub-backed Codex marketplace only. Submission to the official OpenAI directory is **deferred** at the maintainer's request; README Pro is not listed or approved there, and there is no scheduled directory submission. See the [release guide](docs/releasing.md).
-
-### Manual skill installation
-
-You can also clone this repository and copy the standalone skill. Current [Codex documentation](https://learn.chatgpt.com/docs/build-skills) lists `~/.agents/skills/` for user skills. From the repository root on macOS/Linux:
-
-```sh
-mkdir -p ~/.agents/skills
-cp -R skills/readme-pro ~/.agents/skills/
-```
-
-The entry point should be `~/.agents/skills/readme-pro/SKILL.md`; retain the bundled references, UI metadata, and license. Preserve any existing local customizations before copying. Use either the plugin installation or the manual copy to avoid duplicate skill discovery. Codex detects skill changes automatically; restart it if needed.
-
-### Other skill-capable agents
-
-The core is plain Markdown with `name` and `description` frontmatter and relative reference files. Copy the whole `skills/readme-pro/` directory into the skill location documented by your agent. `agents/openai.yaml` supplies Codex-specific UI metadata. Other agents' discovery paths and invocation syntax vary; compatibility must be tested in the chosen agent.
-
-No API key, external service, or runtime package is required by the skill itself. The target project's own setup may have additional requirements.
+> Plugin packaging currently targets the GitHub-backed Codex marketplace only. Submission to the official OpenAI directory is **deferred** at the maintainer's request; README Pro is not listed or approved there, and there is no scheduled directory submission. See the [release guide](docs/releasing.md).
 
 ## Use it
 
-In Codex:
+Ask your coding agent to invoke the skill on a repository:
 
 ```text
-Use $readme-pro to create a README for this repository.
+Use the readme-pro skill to create a README for this repository.
 ```
 
 ```text
-Use $readme-pro to improve this README for developers evaluating the library.
+Use the readme-pro skill to improve this README for developers evaluating the library.
 Preserve our existing branding and contribution links.
 ```
 
 ```text
-Use $readme-pro to review README.md without editing files.
+Use the readme-pro skill to review README.md without editing files.
 Focus on setup accuracy and unsupported claims.
 ```
 
 ```text
-Use $readme-pro to improve only the quick start. Leave the rest of the README as it is.
+Use the readme-pro skill to improve only the quick start. Leave the rest of the README as it is.
 ```
 
-You can specify the reader, documentation language, tone, or files in scope. Otherwise the agent infers sensible choices from the repository. Codex can also select the skill automatically for matching README requests.
+Depending on your host, the agent selects the skill automatically on matching requests or via explicit invocation—for example, `$readme-pro` in Codex or `/readme-pro` in slash-command hosts. You can specify the reader, documentation language, tone, or files in scope; otherwise the agent infers sensible choices from the repository.
 
 ## What to expect
 
@@ -111,7 +119,7 @@ skills/readme-pro/
     └── verification.md
 ```
 
-The entry point contains the workflow. References supply project-specific priorities, presentation decisions, and verification criteria. The repository also includes a portable plugin manifest, a Codex marketplace catalog, [brand assets](assets/README.md), and release tooling. No runtime scripts, external services, or visual templates are required by the skill.
+`SKILL.md` holds the core Agent Skills workflow and works across compatible hosts without runtime scripts, external services, or visual templates. `references/` supplies project-type priorities, presentation decisions, and verification criteria; `agents/openai.yaml` provides optional Codex UI metadata. At the repository root, `plugin.json`, `.agents/plugins/marketplace.json`, [brand assets](assets/README.md), and release tooling supply optional Codex marketplace packaging.
 
 ## Development and contributions
 
