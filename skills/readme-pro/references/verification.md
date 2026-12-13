@@ -20,7 +20,7 @@ If execution needs unavailable hardware, credentials, downloads, paid services, 
 
 - Resolve every added or changed relative file/image path (including `<picture>` light/dark `srcset` paths) from the document's directory and check heading fragments.
 - Check external links when network access is available; distinguish a responding URL from a tested demo or authenticated service. Otherwise report them as unverified.
-- Check heading nesting, blank lines around Markdown inside `<div align="center">` containers, code fences, HTML/Markdown table readability, navigation, cohesive badge styles and targets, and image alt text.
+- Check heading nesting, blank lines around Markdown inside `<div align="center">` containers, code fences, HTML/Markdown table readability, navigation, cohesive badge styles and inline row rendering (no unintended vertical `<br>` stacks), and image alt text.
 - Inspect a GitHub-compatible rendered preview when available at normal reading width and a narrow viewport, including theme-sensitive graphics in light/dark views. Check wrapping of badge/action rows, table readability, and whether stacked branding or media delays the primary task. Report source-only review and any unavailable viewport/theme checks.
 - Remove scaffold text, empty headings, broken placeholders, duplicated material, and unsupported promotional claims. Credential placeholders inside instructions are intentional and should remain clearly labeled.
 

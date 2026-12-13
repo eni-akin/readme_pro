@@ -6,10 +6,7 @@
 
 **An agent skill that turns a repository into a clear, credible, and polished project README.**
 
-[![GitHub stars](https://img.shields.io/github/stars/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/stargazers)
-[![Latest release](https://img.shields.io/github/v/release/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-6D28D9?style=flat-square)](LICENSE)
-[![GitHub Issues](https://img.shields.io/github/issues/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/issues)
+[![GitHub stars](https://img.shields.io/github/stars/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/stargazers) [![Latest release](https://img.shields.io/github/v/release/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-6D28D9?style=flat-square)](LICENSE) [![GitHub Issues](https://img.shields.io/github/issues/eni-akin/readme_pro?style=flat-square&color=6D28D9)](https://github.com/eni-akin/readme_pro/issues)
 
 [Install](#install) &nbsp;·&nbsp; [Use it](#use-it) &nbsp;·&nbsp; [Examples](examples/before-after.md) &nbsp;·&nbsp; [Skill instructions](skills/readme-pro/SKILL.md) &nbsp;·&nbsp; [Releases](https://github.com/eni-akin/readme_pro/releases/latest)
 

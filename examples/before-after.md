@@ -110,10 +110,7 @@ After, given a fictional repository `acme/tracekit` with `assets/icon.png`, GitH
 
 *Inspect local HTTP and gRPC traces in one terminal view.*
 
-[![GitHub stars](https://img.shields.io/github/stars/acme/tracekit?style=flat-square&color=111111)](https://github.com/acme/tracekit/stargazers)
-[![Latest release](https://img.shields.io/github/v/release/acme/tracekit?style=flat-square&color=111111)](https://github.com/acme/tracekit/releases/latest)
-[![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE)
-[![Discord](https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/example)
+[![GitHub stars](https://img.shields.io/github/stars/acme/tracekit?style=flat-square&color=111111)](https://github.com/acme/tracekit/stargazers) [![Latest release](https://img.shields.io/github/v/release/acme/tracekit?style=flat-square&color=111111)](https://github.com/acme/tracekit/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-111111?style=flat-square)](LICENSE) [![Discord](https://img.shields.io/badge/Discord-community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/example)
 
 [Quick start](#quick-start) &nbsp;·&nbsp; [Docs](docs/README.md) &nbsp;·&nbsp; [Releases](https://github.com/acme/tracekit/releases/latest)
 

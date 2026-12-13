@@ -52,7 +52,7 @@ Include badges only when their targets match a verified repository remote, workf
 
 Keep badge strips visually cohesive and easy to scan:
 
-- **Match style and palette per row:** pick one Shields/Badgen style (`flat`, `flat-square`, `social`, or `for-the-badge`) and a unified color palette (e.g., monochrome `color=111111` or a single project accent hex) across each strip rather than mixing mismatched styles. Separate badges with spaces or newlines so narrow viewports wrap cleanly; use `&nbsp;` between prominent CTA buttons.
+- **Match style and palette per row:** pick one Shields/Badgen style (`flat`, `flat-square`, `social`, or `for-the-badge`) and a unified color palette (e.g., monochrome `color=111111` or a single project accent hex) across each strip rather than mixing mismatched styles. Keep Markdown `[![...]](...)` badges space-separated on one line per row (or use raw HTML `<a href="..."><img ...></a>` inside `<p align="center">`) so narrow viewports wrap naturally without GFM line-break renderers inserting `<br>` stacks; use `&nbsp;` between prominent CTA buttons.
 - **Tier status badges separately from large CTA buttons:**
   - **Status, availability & terms row (`flat`, `flat-square`, or `social`):**
     - **Stars** (`img.shields.io/github/stars/OWNER/REPO` or `?style=social`) → link to `/stargazers`
